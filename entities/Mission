@@ -1,0 +1,68 @@
+{
+  "name": "Mission",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "chapter": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "grade": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "failed"
+      ],
+      "default": "active"
+    },
+    "xp_reward": {
+      "type": "number",
+      "default": 50
+    },
+    "coins_reward": {
+      "type": "number",
+      "default": 20
+    },
+    "learning_content": {
+      "type": "string"
+    },
+    "mcq_questions": {
+      "type": "string"
+    },
+    "tf_questions": {
+      "type": "string"
+    },
+    "rapid_fire_questions": {
+      "type": "string"
+    },
+    "fill_blank_questions": {
+      "type": "string"
+    },
+    "completed_parts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "score": {
+      "type": "number",
+      "default": 0
+    },
+    "time_spent_minutes": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": []
+}

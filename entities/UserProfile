@@ -1,0 +1,140 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "username": {
+      "type": "string"
+    },
+    "grade": {
+      "type": "string"
+    },
+    "school_board": {
+      "type": "string",
+      "enum": [
+        "CBSE",
+        "ICSE",
+        "State Board",
+        "IB",
+        "Other"
+      ]
+    },
+    "subjects": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "study_styles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "daily_study_goal_minutes": {
+      "type": "number",
+      "default": 60
+    },
+    "daily_xp_target": {
+      "type": "number",
+      "default": 100
+    },
+    "daily_mission_target": {
+      "type": "number",
+      "default": 3
+    },
+    "xp": {
+      "type": "number",
+      "default": 0
+    },
+    "coins": {
+      "type": "number",
+      "default": 0
+    },
+    "level": {
+      "type": "string",
+      "default": "Beginner"
+    },
+    "rank": {
+      "type": "string",
+      "default": "Bronze"
+    },
+    "streak": {
+      "type": "number",
+      "default": 0
+    },
+    "longest_streak": {
+      "type": "number",
+      "default": 0
+    },
+    "last_active_date": {
+      "type": "string"
+    },
+    "missions_completed": {
+      "type": "number",
+      "default": 0
+    },
+    "total_study_minutes": {
+      "type": "number",
+      "default": 0
+    },
+    "avatar": {
+      "type": "string",
+      "default": "wizard"
+    },
+    "theme": {
+      "type": "string",
+      "default": "default"
+    },
+    "referral_code": {
+      "type": "string"
+    },
+    "referred_by": {
+      "type": "string"
+    },
+    "referral_count": {
+      "type": "number",
+      "default": 0
+    },
+    "pet_name": {
+      "type": "string",
+      "default": "Sparky"
+    },
+    "pet_level": {
+      "type": "number",
+      "default": 1
+    },
+    "pet_mood": {
+      "type": "string",
+      "default": "happy"
+    },
+    "achievements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "onboarding_complete": {
+      "type": "boolean",
+      "default": false
+    },
+    "today_xp": {
+      "type": "number",
+      "default": 0
+    },
+    "today_minutes": {
+      "type": "number",
+      "default": 0
+    },
+    "today_missions": {
+      "type": "number",
+      "default": 0
+    },
+    "weekly_xp": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    }
+  },
+  "required": []
+}

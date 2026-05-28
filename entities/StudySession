@@ -1,0 +1,25 @@
+{
+  "name": "StudySession",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "duration_minutes": {
+      "type": "number"
+    },
+    "mode": {
+      "type": "string"
+    },
+    "xp_earned": {
+      "type": "number"
+    },
+    "focus_score": {
+      "type": "number"
+    },
+    "date": {
+      "type": "string"
+    }
+  },
+  "required": []
+}
